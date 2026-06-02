@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b2e76fe6752ea3144b4ae30173f2f819
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 126490
+  packageName: Wooden GUI
+  packageVersion: 2.0
+  assetPath: Assets/_Project/Animations/UI/LoadingController.controller
+  uploadId: 749652

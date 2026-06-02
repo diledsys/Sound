@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 97827264e7fe83546a10bd5f9f071318
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 126490
+  packageName: Wooden GUI
+  packageVersion: 2.0
+  assetPath: Assets/_Project/Animations/UI/LoadingAnimation.anim
+  uploadId: 749652

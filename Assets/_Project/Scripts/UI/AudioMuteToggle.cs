@@ -13,16 +13,21 @@ public class AudioMuteToggle : MonoBehaviour
 
     private void OnEnable()
     {
-        _toggle.onValueChanged.AddListener(SetMute);
-        SetMute(_toggle.isOn);
+        _toggle.onValueChanged.AddListener(HandleToggleValueChanged);
+        ApplyMute(_toggle.isOn);
     }
 
     private void OnDisable()
     {
-        _toggle.onValueChanged.RemoveListener(SetMute);
+        _toggle.onValueChanged.RemoveListener(HandleToggleValueChanged);
     }
 
-    private void SetMute(bool isMuted)
+    private void HandleToggleValueChanged(bool isMuted)
+    {
+        ApplyMute(isMuted);
+    }
+
+    private void ApplyMute(bool isMuted)
     {
         AudioListener.pause = isMuted;
     }

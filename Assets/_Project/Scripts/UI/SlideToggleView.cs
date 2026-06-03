@@ -17,13 +17,18 @@ public class SlideToggleView : MonoBehaviour
 
     private void OnEnable()
     {
-        _toggle.onValueChanged.AddListener(UpdateView);
+        _toggle.onValueChanged.AddListener(HandleToggleValueChanged);
         UpdateView(_toggle.isOn);
     }
 
     private void OnDisable()
     {
-        _toggle.onValueChanged.RemoveListener(UpdateView);
+        _toggle.onValueChanged.RemoveListener(HandleToggleValueChanged);
+    }
+
+    private void HandleToggleValueChanged(bool isOn)
+    {
+        UpdateView(isOn);
     }
 
     private void UpdateView(bool isOn)

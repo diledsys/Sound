@@ -22,25 +22,38 @@ public class SoundToggle : MonoBehaviour
 
     private void OnEnable()
     {
-        _toggle.onValueChanged.AddListener(SetSound);
-        SetSound(_toggle.isOn);
+        _toggle.onValueChanged.AddListener(HandleToggleValueChanged);
+        UpdatePlayback(_toggle.isOn);
     }
 
     private void OnDisable()
     {
-        _toggle.onValueChanged.RemoveListener(SetSound);
+        _toggle.onValueChanged.RemoveListener(HandleToggleValueChanged);
     }
 
-    private void SetSound(bool isOn)
+    private void HandleToggleValueChanged(bool isEnabled)
     {
-        if (isOn)
-        {
-            if (_audioSource.isPlaying == false)
-                _audioSource.Play();
-        }
+        UpdatePlayback(isEnabled);
+    }
+
+    private void UpdatePlayback(bool shouldPlay)
+    {
+        if (shouldPlay)
+            StartPlayback();
         else
-        {
-            _audioSource.Stop();
-        }
+            StopPlayback();
+    }
+
+    private void StartPlayback()
+    {
+        if (_audioSource.isPlaying)
+            return;
+
+        _audioSource.Play();
+    }
+
+    private void StopPlayback()
+    {
+        _audioSource.Stop();
     }
 }

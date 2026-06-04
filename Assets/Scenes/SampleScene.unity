@@ -354,7 +354,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1990666320054449102, guid: 8e680f6c824f8df42b74872c22fd5f52, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1579525683}
   m_SourcePrefab: {fileID: 100100000, guid: 8e680f6c824f8df42b74872c22fd5f52, type: 3}
 --- !u!1 &13724667 stripped
 GameObject:
@@ -762,6 +765,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 4446521896057292278, guid: 10907a5e3eb5b944a9bbcd3109fdc008, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -4739651515949078264, guid: c85581eea3c77534da711fb2a43add97, type: 3}
     - target: {fileID: 4623047336146094773, guid: 10907a5e3eb5b944a9bbcd3109fdc008, type: 3}
       propertyPath: m_Layer
       value: 3
@@ -870,6 +877,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 7079542450545940392, guid: 10907a5e3eb5b944a9bbcd3109fdc008, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -4739651515949078264, guid: c85581eea3c77534da711fb2a43add97, type: 3}
     - target: {fileID: 7264152776326325979, guid: 10907a5e3eb5b944a9bbcd3109fdc008, type: 3}
       propertyPath: m_Layer
       value: 3
@@ -2606,6 +2617,23 @@ AudioSource:
   m_CorrespondingSourceObject: {fileID: 2167465439129275934, guid: 6cb3051f562fbd54c8003cc8a2507fd3, type: 3}
   m_PrefabInstance: {fileID: 1863497149}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1579525678 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1990666320054449102, guid: 8e680f6c824f8df42b74872c22fd5f52, type: 3}
+  m_PrefabInstance: {fileID: 39437}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1579525683
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1579525678}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44ce9a100f047b84cb2f32cf7d698b55, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioMuteToggle
 --- !u!1 &1600187130
 GameObject:
   m_ObjectHideFlags: 0

@@ -17,9 +17,7 @@ namespace WoodenGUI
 
         private bool _isOn;
 
-        public event Action<bool> OnSlideToggle;
-
-        public bool IsOn => _isOn;
+        public event Action<bool> SoundSlideToggle;
 
         private void Awake()
         {
@@ -43,7 +41,7 @@ namespace WoodenGUI
             UpdateView();
 
             if (invokeEvent)
-                OnSlideToggle?.Invoke(_isOn);
+                SoundSlideToggle?.Invoke(_isOn);
         }
 
         private void UpdateView()
